@@ -66,7 +66,7 @@ brew install permguard/tap/cli
 ## Agentic Fabric
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/fabric.png" alt="Permguard Agentic Fabric. The Agentic Trust Fabric (Trust Anchors, PIC, Composition Gate) establishes what can be trusted and verifies every execution step. The Agentic Execution Fabric (human in the loop, orchestration, choreography, transport) determines how execution flows, and Soglia is the runtime that implements it: one fresh, isolated Execution per call, authority becomes physical, effects stay mediated. Agent connectors plug in LangChain, Google ADK, Microsoft Agent Framework, Strands Agents and more. Agents think. AEF executes. ATF ensures trust." width="820">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/fabric.png" alt="Permguard Agentic Fabric. The Agentic Trust Fabric (Trust Anchors, PIC, Composition Gate) establishes what can be trusted and verifies every execution step. The Agentic Execution Fabric (human in the loop, orchestration, choreography, transport) determines how execution flows, and runs every step the Agentic Trust Fabric has verified. Agent connectors plug in LangChain, Google ADK, Microsoft Agent Framework, Strands Agents and more. Agents think. AEF executes. ATF ensures trust." width="820">
 </p>
 
 **In development.**
@@ -77,7 +77,6 @@ Keep your agent framework and plug it in: authority only shrinks, guardrails liv
 
 - **Agentic Trust Fabric (ATF)** establishes what can be trusted: Trust Anchors hold the policies for authority and continuity, PIC carries authority from step to step, the Composition Gate controls how authority is combined.
 - **Agentic Execution Fabric (AEF)** determines how execution flows: orchestration, choreography and transport, with a human in the loop.
-- **[Soglia](https://github.com/permguard/soglia)** is the runtime that implements the AEF: every call runs in its own isolated Execution, where authority becomes physical, and effects leave only through mediated boundaries.
 
 | Proof   | Name                  | What it proves                                         |
 | ------- | --------------------- | ------------------------------------------------------ |
@@ -114,11 +113,10 @@ And not every residual risk may be accepted: in regulated sectors, laws and comp
 
 ## Repositories
 
-| Repository                                                | What it is                                                          | Status         |
-| --------------------------------------------------------- | ------------------------------------------------------------------- | -------------- |
-| [permguard](https://github.com/permguard/permguard)       | The Policy Decision Point: CLI, control plane, data plane           | Available      |
-| [soglia](https://github.com/permguard/soglia)             | Trusted execution for AI agents, under authority that never expands | In development |
-| [homebrew-tap](https://github.com/permguard/homebrew-tap) | Homebrew tap for the CLI                                            | Available      |
+| Repository                                                | What it is                                                | Status    |
+| --------------------------------------------------------- | --------------------------------------------------------- | --------- |
+| [permguard](https://github.com/permguard/permguard)       | The Policy Decision Point: CLI, control plane, data plane | Available |
+| [homebrew-tap](https://github.com/permguard/homebrew-tap) | Homebrew tap for the CLI                                  | Available |
 
 <details>
 <summary><b>The research</b></summary>
