@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/hero.png" alt="Permguard: Authorization and Trust for the Agentic Era. From valid permissions to verifiable authority." width="820">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/hero-stack.png" alt="Permguard: Authorization and Trust for the Agentic Era. From valid permissions to verifiable authority. Open source at the core, enterprise around it." width="820">
 </p>
 
 <p align="center">
@@ -18,15 +18,29 @@
 <p align="center">
   <a href="https://permguard.com"><b>Website</b></a> ·
   <a href="https://docs.permguard.com/"><b>Documentation</b></a> ·
-  <a href="https://www.pic-protocol.org"><b>PIC protocol</b></a> ·
-  <a href="https://raw.githubusercontent.com/permguard/.github/main/assets/permguard-brochure-en.pdf"><b>Brochure (PDF)</b></a>
+  <a href="https://www.pic-protocol.org"><b>PIC protocol</b></a>
 </p>
 
-<h3 align="center">Two products. One idea: authority you can verify.</h3>
+<h3 align="center">One stack for the agentic era: open source at the core, enterprise around it.</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/products.png" alt="Policy Decision Point, available: check the policy before you go on. Policy as code in Cedar and Rego, decides next to the workload, decisions kept as signed evidence; for applications, gateways and infrastructure. Agentic Fabric, in development: keep your agent framework, add the security overlay. Authority only shrinks, guardrails inside the protocol, executions never mix; for AI agents, with any agent framework." width="820">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/stack.png" alt="Open source, Apache-2.0: Permguard Community, the Policy Decision Point. Policy as code in Cedar and Rego, decides right next to the workload, decisions kept as signed evidence; for applications, gateways and infrastructure. Enterprise, commercial licence: Permguard Enterprise and Permagent. Administration, governance and evidence, AI agents for everyone at work, every action checked by Permguard; for companies that put AI agents to work. One idea: authority you can verify." width="820">
 </p>
+
+We build the whole stack.
+**Permguard Community**, the Policy Decision Point, is open source under Apache-2.0.
+**Permguard Enterprise** and **Permagent** are under a commercial licence: administration, governance and evidence for the company, and AI agents for the people who work in it.
+
+## Permagent × Permguard
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/permagent.png" alt="Four steps. Your people ask, in Permagent Desktop: summarise the Q3 notes into a report. The agent works: it wants to read the notes, send an email outside the company and write report.md. Permguard checks every step: reading is allowed, the email is blocked, the write is approved by Anna. Your systems stay safe: files read, email protected, report written. Every action checked first, every decision on record." width="820">
+</p>
+
+**Your people ask. The agent works. Permguard checks every step.**
+Permagent gives your people AI agents that get real work done: Permagent Desktop for everyone, Permagent Code for developers, with frontier or local models, governed.
+Permguard stands between those agents and your systems: every action is checked before it happens, what matters waits for a person, and everything is recorded.
+[Discover Permagent](https://permguard.com/permagent).
 
 ## The problem
 
@@ -63,20 +77,19 @@ brew install permguard/tap/cli
 
 </details>
 
-## Agentic Fabric
+## Why permissions are not enough
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/fabric.png" alt="Permguard Agentic Fabric. The Agentic Trust Fabric (Trust Anchors, PIC, Composition Gate) establishes what can be trusted and verifies every execution step. The Agentic Execution Fabric (human in the loop, orchestration, choreography, transport) determines how execution flows, and runs every step the Agentic Trust Fabric has verified. Agent connectors plug in LangChain, Google ADK, Microsoft Agent Framework, Strands Agents and more. Agents think. AEF executes. ATF ensures trust." width="820">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/residual.png" alt="Left: risk falls through security controls into a basin holding a chosen residual and a structural residual, what the protocol cannot see. Right: two executions climb the lineage axis L and project onto the same point (o, r) of the operation-resource plane." width="820">
 </p>
 
-**In development.**
-Keep your agent framework and plug it in: authority only shrinks, guardrails live inside the protocol, executions never mix.
+**Same key. Same bytes. Different history.**
+A token sees the operation and the resource, not the execution: PIC adds the missing coordinate.
 
 <details>
-<summary><b>How it works</b></summary>
+<summary><b>PIC: authority you can verify</b></summary>
 
-- **Agentic Trust Fabric (ATF)** establishes what can be trusted: Trust Anchors hold the policies for authority and continuity, PIC carries authority from step to step, the Composition Gate controls how authority is combined.
-- **Agentic Execution Fabric (AEF)** determines how execution flows: orchestration, choreography and transport, with a human in the loop.
+PIC carries authority from step to step: it can only shrink, and executions never mix.
 
 | Proof   | Name                  | What it proves                                         |
 | ------- | --------------------- | ------------------------------------------------------ |
@@ -89,15 +102,6 @@ Guarantees hold within the protocol itself, under the model's stated assumptions
 Learn more at [pic-protocol.org](https://www.pic-protocol.org).
 
 </details>
-
-## Why permissions are not enough
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/residual.png" alt="Left: risk falls through security controls into a basin holding a chosen residual and a structural residual, what the protocol cannot see. Right: two executions climb the lineage axis L and project onto the same point (o, r) of the operation-resource plane." width="820">
-</p>
-
-**Same key. Same bytes. Different history.**
-A token sees the operation and the resource, not the execution: PIC adds the missing coordinate.
 
 ### Security, governance and residual risk
 
