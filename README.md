@@ -34,13 +34,19 @@ We build the whole stack.
 ## Permagent × Permguard
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/permagent-desktop-code.png" alt="Permagent. Agentic Intelligence. Governed by Design. Built for mission-critical operations in regulated enterprise environments. Permagent Desktop, where an agent waits for approval before writing a report, and Permagent Code in a terminal, asking before it writes a file." width="820">
+</p>
+
+Permagent gives your people AI agents that get real work done: Permagent Desktop for everyone, Permagent Code for developers, with frontier or local models, governed.
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/permguard/.github/main/assets/readme/permagent.png" alt="Four steps. Your people ask, in Permagent Desktop: summarise the Q3 notes into a report. The agent works: it wants to read the notes, send an email outside the company and write report.md. Permguard checks every step: reading is allowed, the email is blocked, the write is approved by Anna. Your systems stay safe: files read, email protected, report written. Every action checked first, every decision on record." width="820">
 </p>
 
 **Your people ask. The agent works. Permguard checks every step.**
-Permagent gives your people AI agents that get real work done: Permagent Desktop for everyone, Permagent Code for developers, with frontier or local models, governed.
 Permguard stands between those agents and your systems: every action is checked before it happens, what matters waits for a person, and everything is recorded.
-[Discover Permagent](https://permguard.com/permagent).
+Governance comes with it: rules your company writes once, and every decision kept as evidence for audits, the AI Act and the GDPR.
+[Discover Permagent](https://permguard.com/permagent) · [Governance](https://permguard.com/governance).
 
 ## The problem
 
